@@ -1,0 +1,49 @@
+name: ${name}
+version: ${version}
+main: dev.nexusdevs.nexusskywars.paper.NexusSkywarsPlugin
+loader: dev.nexusdevs.nexusskywars.paper.loader.NexusPluginLoader
+api-version: '1.21'
+folia-supported: true
+authors:
+  - ${author}
+description: Premium, fully GUI-customizable, Folia-native SkyWars plugin for Paper, Purpur, and Folia (1.21-26.3).
+website: https://nexusdevs.dev
+
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    MiniPlaceholders:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    LuckPerms:
+      load: BEFORE
+      required: false
+    floodgate:
+      load: BEFORE
+      required: false
+    ItemsAdder:
+      load: BEFORE
+      required: false
+    Nexo:
+      load: BEFORE
+      required: false
+    Oraxen:
+      load: BEFORE
+      required: false
+    CraftEngine:
+      load: BEFORE
+      required: false
+    Vulcan:
+      load: BEFORE
+      required: false
+    GrimAC:
+      load: BEFORE
+      required: false
+    PolarLoader:
+      load: BEFORE
+      required: false

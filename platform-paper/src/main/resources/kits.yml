@@ -1,0 +1,52 @@
+config-version: 1
+kits:
+  default:
+    display-name: "<gray>Default Scout"
+    icon: "STONE_SWORD"
+    price: 0
+    permission: ""
+    mode-scope: "ALL"
+    lore:
+      - "<gray>Balanced starter gear for every match."
+      - "<yellow>Includes Stone Sword, Stone Pickaxe, 16 Oak Planks."
+    items:
+      0: "STONE_SWORD:1"
+      1: "STONE_PICKAXE:1"
+      2: "OAK_PLANKS:16"
+  knight:
+    display-name: "<gold>Knight"
+    icon: "GOLDEN_SWORD"
+    price: 1500
+    permission: ""
+    mode-scope: "NORMAL"
+    lore:
+      - "<gray>Strong early island rush weapon."
+      - "<yellow>Includes Iron Sword & Golden Helmet."
+    items:
+      0: "IRON_SWORD:1"
+      39: "GOLDEN_HELMET:1"
+  ecologist:
+    display-name: "<green>Ecologist"
+    icon: "IRON_AXE"
+    price: 1000
+    permission: ""
+    mode-scope: "ALL"
+    lore:
+      - "<gray>Bridge immediately to mid."
+      - "<yellow>Includes Iron Axe & 32 Oak Logs."
+    items:
+      0: "IRON_AXE:1"
+      1: "OAK_LOG:32"
+  wind_raider:
+    display-name: "<aqua>Wind Raider"
+    icon: "WIND_CHARGE"
+    price: 3000
+    permission: ""
+    mode-scope: "INSANE"
+    lore:
+      - "<gray>Modern 1.21-26.3 vertical mobility kit."
+      - "<yellow>Includes Mace, 8 Wind Charges & Iron Boots."
+    items:
+      0: "MACE:1"
+      1: "WIND_CHARGE:8"
+      36: "IRON_BOOTS:1"

@@ -1,0 +1,66 @@
+config-version: 1
+tables:
+  NORMAL_ISLAND:
+    vote-tier: NORMAL
+    chest-tier: ISLAND
+    min-items: 4
+    max-items: 6
+    entries:
+      sword_stone: { item: "STONE_SWORD", min: 1, max: 1, weight: 25, essential: "WEAPON" }
+      sword_iron: { item: "IRON_SWORD", min: 1, max: 1, weight: 12, essential: "WEAPON" }
+      blocks_wood: { item: "OAK_PLANKS", min: 16, max: 32, weight: 30, essential: "BLOCKS" }
+      blocks_stone: { item: "COBBLESTONE", min: 16, max: 24, weight: 22, essential: "BLOCKS" }
+      armor_iron_chest: { item: "IRON_CHESTPLATE", min: 1, max: 1, weight: 16, essential: "ARMOR" }
+      armor_iron_legs: { item: "IRON_LEGGINGS", min: 1, max: 1, weight: 16, essential: "ARMOR" }
+      armor_iron_boots: { item: "IRON_BOOTS", min: 1, max: 1, weight: 18, essential: "ARMOR" }
+      armor_iron_helm: { item: "IRON_HELMET", min: 1, max: 1, weight: 18, essential: "ARMOR" }
+      snowballs: { item: "SNOWBALL", min: 8, max: 16, weight: 18, essential: "UTILITY" }
+      gapple: { item: "GOLDEN_APPLE", min: 1, max: 2, weight: 10, essential: "UTILITY" }
+  NORMAL_SEMI_MID:
+    vote-tier: NORMAL
+    chest-tier: SEMI_MID
+    min-items: 5
+    max-items: 7
+    entries:
+      diamond_sword: { item: "DIAMOND_SWORD", min: 1, max: 1, weight: 18, essential: "WEAPON" }
+      bow: { item: "BOW", min: 1, max: 1, weight: 16, essential: "UTILITY" }
+      arrows: { item: "ARROW", min: 12, max: 24, weight: 22, essential: "UTILITY" }
+      diamond_helm: { item: "DIAMOND_HELMET", min: 1, max: 1, weight: 15, essential: "ARMOR" }
+      diamond_boots: { item: "DIAMOND_BOOTS", min: 1, max: 1, weight: 15, essential: "ARMOR" }
+      wind_charge: { item: "WIND_CHARGE", min: 4, max: 8, weight: 14, essential: "UTILITY" }
+      gapple: { item: "GOLDEN_APPLE", min: 2, max: 3, weight: 14, essential: "UTILITY" }
+  NORMAL_CENTER:
+    vote-tier: NORMAL
+    chest-tier: CENTER
+    min-items: 5
+    max-items: 8
+    entries:
+      diamond_chest: { item: "DIAMOND_CHESTPLATE", min: 1, max: 1, weight: 18, essential: "ARMOR" }
+      diamond_legs: { item: "DIAMOND_LEGGINGS", min: 1, max: 1, weight: 18, essential: "ARMOR" }
+      ender_pearl: { item: "ENDER_PEARL", min: 1, max: 3, weight: 20, essential: "UTILITY" }
+      mace: { item: "MACE", min: 1, max: 1, weight: 8, essential: "WEAPON" }
+      tnt: { item: "TNT", min: 4, max: 10, weight: 15, essential: "UTILITY" }
+      gapple: { item: "GOLDEN_APPLE", min: 2, max: 4, weight: 20, essential: "UTILITY" }
+  OVERPOWERED_ISLAND:
+    vote-tier: OVERPOWERED
+    chest-tier: ISLAND
+    min-items: 5
+    max-items: 7
+    entries:
+      diamond_sword: { item: "DIAMOND_SWORD", min: 1, max: 1, weight: 25, essential: "WEAPON" }
+      blocks_stone: { item: "STONE_BRICKS", min: 32, max: 64, weight: 30, essential: "BLOCKS" }
+      diamond_chest: { item: "DIAMOND_CHESTPLATE", min: 1, max: 1, weight: 20, essential: "ARMOR" }
+      diamond_boots: { item: "DIAMOND_BOOTS", min: 1, max: 1, weight: 20, essential: "ARMOR" }
+      ender_pearl: { item: "ENDER_PEARL", min: 1, max: 2, weight: 15, essential: "UTILITY" }
+      gapple: { item: "GOLDEN_APPLE", min: 2, max: 4, weight: 20, essential: "UTILITY" }
+  OVERPOWERED_CENTER:
+    vote-tier: OVERPOWERED
+    chest-tier: CENTER
+    min-items: 6
+    max-items: 9
+    entries:
+      netherite_sword: { item: "NETHERITE_SWORD", min: 1, max: 1, weight: 14, essential: "WEAPON" }
+      netherite_chest: { item: "NETHERITE_CHESTPLATE", min: 1, max: 1, weight: 12, essential: "ARMOR" }
+      ender_pearl: { item: "ENDER_PEARL", min: 3, max: 6, weight: 24, essential: "UTILITY" }
+      enchanted_gapple: { item: "ENCHANTED_GOLDEN_APPLE", min: 1, max: 1, weight: 6, essential: "UTILITY" }
+      wind_charge: { item: "WIND_CHARGE", min: 8, max: 16, weight: 18, essential: "UTILITY" }

@@ -1,0 +1,68 @@
+config-version: 1
+perks:
+  juggernaut:
+    display-name: "<red>Juggernaut"
+    icon: "GOLDEN_APPLE"
+    max-tier: 5
+    base-cost: 2000
+    cost-multiplier: 1.8
+    base-value: 2.0
+    per-tier-step: 2.0
+    description:
+      - "<gray>Gain Regeneration I after every kill."
+      - "<yellow>Duration: <white>{value}s"
+  anti_clean:
+    display-name: "<green>Anti-Clean"
+    icon: "GLISTERING_MELON_SLICE"
+    max-tier: 5
+    base-cost: 2500
+    cost-multiplier: 1.85
+    base-value: 2.0
+    per-tier-step: 1.0
+    description:
+      - "<gray>Instantly heal hearts upon eliminating a player."
+      - "<yellow>Heal: <white>{value} HP"
+  black_magic:
+    display-name: "<dark_purple>Black Magic"
+    icon: "ENDER_PEARL"
+    max-tier: 5
+    base-cost: 3000
+    cost-multiplier: 1.9
+    base-value: 10.0
+    per-tier-step: 5.0
+    description:
+      - "<gray>Chance to receive an Ender Pearl on void kills."
+      - "<yellow>Chance: <white>{value}%"
+  bridger:
+    display-name: "<gold>Bridger"
+    icon: "OAK_PLANKS"
+    max-tier: 5
+    base-cost: 1800
+    cost-multiplier: 1.75
+    base-value: 10.0
+    per-tier-step: 5.0
+    description:
+      - "<gray>Chance to not consume a block when placing."
+      - "<yellow>Save Chance: <white>{value}%"
+  adrenaline_boost:
+    display-name: "<aqua>Adrenaline Boost"
+    icon: "SUGAR"
+    max-tier: 5
+    base-cost: 2000
+    cost-multiplier: 1.8
+    base-value: 3.0
+    per-tier-step: 1.5
+    description:
+      - "<gray>Gain Speed II after scoring a kill."
+      - "<yellow>Duration: <white>{value}s"
+  lucky_charm:
+    display-name: "<yellow>Lucky Charm"
+    icon: "GOLD_INGOT"
+    max-tier: 5
+    base-cost: 2200
+    cost-multiplier: 1.8
+    base-value: 8.0
+    per-tier-step: 4.0
+    description:
+      - "<gray>Chance to receive a Golden Apple on kill."
+      - "<yellow>Chance: <white>{value}%"

@@ -1,0 +1,83 @@
+config-version: 1
+cosmetics:
+  glass_default:
+    category: CAGE
+    display-name: "<white>Classic Glass Cage"
+    icon: "GLASS"
+    value-data: "GLASS"
+    price: 0
+    rarity: COMMON
+    bedrock-mount-safe: true
+    lore: ["<gray>Clean 3x3 clear glass spawn cage."]
+  cage_neon_cyan:
+    category: CAGE
+    display-name: "<aqua>Neon Cyan Cage"
+    icon: "CYAN_STAINED_GLASS"
+    value-data: "CYAN_STAINED_GLASS"
+    price: 1500
+    rarity: RARE
+    bedrock-mount-safe: true
+    lore: ["<gray>Vibrant cyan stained glass spawn cage."]
+  cage_amethyst:
+    category: CAGE
+    display-name: "<light_purple>Amethyst Geode Cage"
+    icon: "PURPLE_STAINED_GLASS"
+    value-data: "PURPLE_STAINED_GLASS"
+    price: 3500
+    rarity: EPIC
+    bedrock-mount-safe: true
+    lore: ["<gray>Crystal-inspired purple glass cage."]
+  kill_lightning:
+    category: KILL_EFFECT
+    display-name: "<yellow>Zeus Strike"
+    icon: "LIGHTNING_ROD"
+    value-data: "LIGHTNING"
+    price: 2500
+    rarity: EPIC
+    bedrock-mount-safe: true
+    lore: ["<gray>Strikes harmless lightning on elimination."]
+  kill_heart_burst:
+    category: KILL_EFFECT
+    display-name: "<red>Heart Explosion"
+    icon: "POPPY"
+    value-data: "HEART_BURST"
+    price: 1500
+    rarity: RARE
+    bedrock-mount-safe: true
+    lore: ["<gray>Bursts heart particles at the victim location."]
+  trail_flame:
+    category: PROJECTILE_TRAIL
+    display-name: "<gold>Blaze Trail"
+    icon: "BLAZE_POWDER"
+    value-data: "FLAME"
+    price: 2000
+    rarity: RARE
+    bedrock-mount-safe: true
+    lore: ["<gray>Leaves fiery particles behind arrows and pearls."]
+  trail_soul:
+    category: PROJECTILE_TRAIL
+    display-name: "<aqua>Soul Flame Trail"
+    icon: "SOUL_LANTERN"
+    value-data: "SOUL_FIRE_FLAME"
+    price: 3000
+    rarity: EPIC
+    bedrock-mount-safe: true
+    lore: ["<gray>Leaves eerie cyan soul flames behind projectiles."]
+  firework_frenzy:
+    category: VICTORY_DANCE
+    display-name: "<gold>Firework Frenzy"
+    icon: "FIREWORK_ROCKET"
+    value-data: "FIREWORKS"
+    price: 0
+    rarity: COMMON
+    bedrock-mount-safe: true
+    lore: ["<gray>Launches celebratory fireworks around the winner."]
+  meteor_shower:
+    category: VICTORY_DANCE
+    display-name: "<red>Meteor Shower"
+    icon: "FIRE_CHARGE"
+    value-data: "METEOR_SHOWER"
+    price: 5000
+    rarity: LEGENDARY
+    bedrock-mount-safe: true
+    lore: ["<gray>Rains cosmetic fireballs safely around the arena."]

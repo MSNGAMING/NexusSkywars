@@ -1,0 +1,44 @@
+config-version: 1
+id: admin_hub
+title: "<gradient:#f43f5e:#f97316><bold>NexusSkywars</bold></gradient> <dark_gray>| <white>Admin Studio"
+rows: 3
+fill-material: "BLACK_STAINED_GLASS_PANE"
+slots:
+  10:
+    item: "BLAZE_ROD"
+    name: "<gold><bold>Visual Arena Wizard"
+    lore:
+      - "<gray>Create arenas, get setup wand, scan chests,"
+      - "<gray>toggle 1.8/Modern PvP, and capture ZSTD snapshots."
+    action: "ADMIN:ARENA_WIZARD"
+    sound: "UI_BUTTON_CLICK"
+  12:
+    item: "CHEST"
+    name: "<aqua><bold>Visual Loot Table Editor"
+    lore:
+      - "<gray>Drag-and-drop items, tune weights, essentials,"
+      - "<gray>and run live Drop Simulator previews."
+    action: "ADMIN:LOOT_EDITOR"
+    sound: "UI_BUTTON_CLICK"
+  14:
+    item: "ARMOR_STAND"
+    name: "<green><bold>Visual Kit Creator"
+    lore:
+      - "<gray>Capture your current inventory as a kit"
+      - "<gray>and configure price, icon, and mode scope."
+    action: "ADMIN:KIT_CREATOR"
+    sound: "UI_BUTTON_CLICK"
+  16:
+    item: "PAINTING"
+    name: "<light_purple><bold>Live In-Game Menu Designer"
+    lore:
+      - "<gray>Move slots, swap icons, and edit MiniMessage"
+      - "<gray>titles/lore live using Paper Dialogs or chat."
+    action: "ADMIN:MENU_DESIGNER"
+    sound: "UI_BUTTON_CLICK"
+  22:
+    item: "REDSTONE_TORCH"
+    name: "<yellow>Run Diagnostics (/sw doctor)"
+    lore: ["<gray>Validate arenas, Folia spacing, DB, and hooks."]
+    action: "ADMIN:DOCTOR"
+    sound: "UI_BUTTON_CLICK"

@@ -1,0 +1,67 @@
+config-version: 1
+
+plugin:
+  author: NexusDevs
+  debug: false
+  default-locale: en_US
+  lobby-world-key: "minecraft:overworld"
+  lobby-spawn:
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+storage:
+  type: SQLITE # SQLITE or MYSQL
+  host: localhost
+  port: 3306
+  database: nexusskywars
+  username: root
+  password: ""
+  pool-size: 8
+  snapshot-players-on-join: true
+
+gameplay:
+  disable-hunger: true
+  guaranteed-island-essentials: true
+  regenerate-broken-chests-on-refill: true
+  cage-drop-fall-immunity-seconds: 5
+  ender-pearl-damage: false
+  void-kill-attribution-seconds: 10
+  assist-window-seconds: 12
+  refill-interval-seconds: 120
+  sudden-death-seconds: 300
+  countdown-seconds: 10
+  min-players-percent: 50
+  default-combat-profile: MODERN # MODERN or LEGACY_1_8
+  legacy-kb:
+    horizontal: 0.42
+    vertical: 0.36
+  rewards:
+    kill-coins: 25
+    kill-xp: 15
+    assist-coins: 10
+    assist-xp: 5
+    win-coins: 150
+    win-xp: 100
+    kill-souls: 1
+    win-souls: 5
+
+reset-engine:
+  diff-threshold-percent: 30.0
+  tick-budget-ms: 4
+  min-tps-threshold: 19.0
+  recommended-arena-spacing-blocks: 512
+  watchdog-timeout-seconds: 45
+
+voting:
+  enabled: true
+  vip-weight-permissions:
+    "nexusskywars.vote.weight.3": 3
+    "nexusskywars.vote.weight.2": 2
+
+bedrock:
+  enabled: true
+  use-cumulus-forms: true
+  safe-victory-dances: true
